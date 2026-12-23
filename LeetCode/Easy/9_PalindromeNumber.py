@@ -10,12 +10,8 @@ class Solution(object):
         res=0
 
         while num>0:
-            large=num%10
-            res=(res*10)+large
+            last=num%10
+            res=(res*10)+last
             num=num//10
-        
-        if x==res:
-            return True
-        else:
-            return False
+        return x==res
         
