@@ -13,5 +13,9 @@ class Solution(object):
             large=num%10
             res=(res*10)+large
             num=num//10
-        return x==res
+        
+        if x==res:
+            return True
+        else:
+            return False
         
