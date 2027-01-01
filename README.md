@@ -7,5 +7,5 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 
 | Platform | Total Solved | Easy | Medium | Hard | Rank / Score |
 | --- | --- | --- | --- | --- | --- |
-| [LeetCode](https://leetcode.com/u/lowkeydevv/) | 127 | 44 | 74 | 9 | #1,432,368 |
+| [LeetCode](https://leetcode.com/u/lowkeydevv/) | 128 | 45 | 74 | 9 | #1,427,421 |
 <!-- COMMITDSA_END -->
